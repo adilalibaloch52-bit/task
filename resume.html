@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="resune.css">
+    <link rel="stylesheet" href="resume.js">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-section">
+        <h2>Resume Builder</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="text" id="email" placeholder="Email">
+        <input type="text" id="phone" placeholder="Phone">
+        <textarea id="summary" placeholder="Profile Summary"></textarea>
+        <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+        <textarea id="education" placeholder="Education"></textarea>
+
+        <button onclick="generateResume()">Generate Resume</button>
+    </div>
+
+    <div class="resume-section">
+        <h1 id="r-name"></h1>
+        <p id="r-email"></p>
+        <p id="r-phone"></p>
+
+        <h3>Summary</h3>
+        <p id="r-summary"></p>
+
+        <h3>Skills</h3>
+        <ul id="r-skills"></ul>
+
+        <h3>Education</h3>
+        <p id="r-education"></p>
+    </div>
+</div>
+
+<script src="resume.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
